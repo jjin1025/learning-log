@@ -7,6 +7,8 @@ Path - specific section of a web address that specifies what exactly you're tryi
 Protocol Version - application layer set of rules that browsers/servers use to request and transfer data
 Headers - key-value pairs of metadata 
 
+12/22/2026
+
 Server Responses
 
 200 OK - successful response
@@ -18,3 +20,9 @@ Server Responses
 500 Internal Server Error - generic code and displayed when a server cannot find a more appropriate 5XX code
 502 Bad Gateway - server recieved an invalid response
 503 Service Unavailable - server is down for maintenance or overloaded
+
+12/23/2026
+
+401 - user does not have valid credentials
+403 - user is not permissioned to access that specific endpoint/resource
+429 - user sent too many requests
